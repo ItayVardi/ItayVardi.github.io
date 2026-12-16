@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 374 110">
+  <defs>
+    <linearGradient id="copper">
+      <stop stop-color="#e8bb96" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#cd8653" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="sand">
+      <stop stop-color="#dfa473" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#eacfb9" stop-opacity=".14"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#copper)" d="M0 4C85 25 105 70 212 110H0Z"/>
+  <path fill="url(#sand)" d="M0 96C231 46 237 45 355 110H0Z"/>
+</svg>
