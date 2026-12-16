@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="502" viewBox="0 0 760 502" fill="none">
+  <title>One server, a root organization and two customers with separate roles and data</title>
+  <rect width="760" height="502" fill="#f8eee5"/>
+  <g stroke="#ab7856" stroke-width="2">
+    <path d="M380 160v30M196 226v-24q0-12 12-12h344q12 0 12 12v24"/>
+    <rect x="134" y="26" width="492" height="134" rx="14" fill="#fcf7f1"/>
+    <g transform="translate(-24 -7)" stroke="#865436" stroke-linejoin="round">
+      <rect x="220" y="52" width="40" height="15" rx="3"/>
+      <rect x="220" y="73" width="40" height="15" rx="3"/>
+      <path d="M226 60h6m-6 21h6"/>
+    </g>
+  </g>
+  <g fill="#fffaf5" stroke="#d4bba7" stroke-width="1.5">
+    <rect x="28" y="226" width="336" height="246" rx="14"/>
+    <rect x="396" y="226" width="336" height="246" rx="14"/>
+    <path d="M60 358h272m96 0h272"/>
+  </g>
+  <g fill="#89583a">
+    <circle cx="196" cy="226" r="5"/><circle cx="564" cy="226" r="5"/>
+  </g>
+  <g text-anchor="middle" font-family="Georgia,serif" fill="#332218" font-size="34">
+    <text x="406" y="74">Velociraptor server</text>
+    <text x="196" y="270">Customer A</text>
+    <text x="564" y="270">Customer B</text>
+  </g>
+  <g text-anchor="middle" font-family="Arial,sans-serif" fill="#59483d" font-size="25">
+    <text x="380" y="125">Root organization</text>
+    <g font-size="23">
+      <text x="196" y="308">A’s clients, datastore</text>
+      <text x="196" y="336">and audit log</text>
+      <text x="564" y="308">B’s clients, datastore</text>
+      <text x="564" y="336">and audit log</text>
+    </g>
+    <text x="196" y="398">A’s security lead</text>
+    <text x="564" y="398">A’s security lead</text>
+    <g fill="#784627" font-weight="bold">
+      <text x="196" y="437">Administrator</text>
+      <text x="564" y="437">No role</text>
+    </g>
+  </g>
+</svg>
